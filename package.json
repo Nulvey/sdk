@@ -1,0 +1,56 @@
+{
+  "name": "nulvey",
+  "version": "1.0.1",
+  "description": "Zero-dependency TypeScript & Node.js SDK for Nulvey — privacy-first transactional and broadcast email API with default zero-body retention and one-time <secret> burn vaults.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.mts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.mts",
+        "default": "./dist/index.mjs"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/sdk.test.mjs"
+  },
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "nulvey",
+    "email",
+    "transactional-email",
+    "broadcast",
+    "webhooks",
+    "sdk",
+    "typescript",
+    "zero-retention",
+    "secret-vault",
+    "resend-compatible"
+  ],
+  "homepage": "https://nulvey.nexatools.in",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nulvey/sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nulvey/sdk/issues"
+  }
+}
