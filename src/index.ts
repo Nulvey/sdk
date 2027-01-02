@@ -267,12 +267,17 @@ export interface SuppressionRecord {
 }
 
 export interface VaultPeekResponse {
-  id?: string;
-  exists?: boolean;
-  burned?: boolean;
-  expired?: boolean;
-  passphrase_required?: boolean;
+  object?: string;
+  vault_id?: string;
+  active?: boolean;
+  ttl?: number;
   expires_at?: string;
+  remaining_seconds?: number;
+  requires_passphrase?: boolean;
+  passphrase_hint?: string | null;
+  bot_safe_peek?: boolean;
+  error?: string;
+  message?: string;
   [key: string]: unknown;
 }
 
